@@ -3,6 +3,9 @@ https://docs.google.com/document/d/1iK6nDj3cc8jSQ-z-fZ-Q5d2YdyO_Gsh0_wQjnnvabdo/
 
 BE CAREFUL: 
 
+Remember your new user credentials after creating it, otherwise you'll have to keep making new admin users 
+on each system
+
 Make sure to always restart network service after any change to IP settings.
 
 Check server connections within vsphere, ensure that the devices are connected to the right networks.
